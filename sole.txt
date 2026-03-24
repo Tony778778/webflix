@@ -1,0 +1,8 @@
+Day 1:
+- Learned git init and git add
+
+Day 2:
+- Practiced git commit
+
+Day 3:
+- Learned branching
