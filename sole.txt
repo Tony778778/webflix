@@ -6,3 +6,7 @@ Day 2:
 
 Day 3:
 - Learned branching
+
+
+This is the starting part addded more texts
+
